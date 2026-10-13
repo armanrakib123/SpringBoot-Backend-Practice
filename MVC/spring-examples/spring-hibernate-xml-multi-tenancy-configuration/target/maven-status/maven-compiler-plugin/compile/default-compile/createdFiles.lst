@@ -1,0 +1,9 @@
+com\springdemo\model\Employee.class
+com\springdemo\multitenancy\CurrentTenantIdentifierResolverImpl.class
+com\springdemo\multitenancy\MultiTenantConnectionProviderImpl.class
+com\springdemo\dao\EmployeeDAOImpl.class
+com\springdemo\master\MasterService.class
+com\springdemo\service\EmployeeService.class
+com\springdemo\dao\EmployeeDAO.class
+com\springdemo\service\EmployeeServiceImpl.class
+com\springdemo\controller\EmployeeController.class

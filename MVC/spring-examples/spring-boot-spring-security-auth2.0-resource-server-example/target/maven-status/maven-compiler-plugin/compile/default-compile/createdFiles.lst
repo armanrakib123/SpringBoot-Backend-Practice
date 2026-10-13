@@ -1,0 +1,3 @@
+com\javadeveloperzone\SpringBootResourceApplicationConfig.class
+com\javadeveloperzone\controller\SpringBootResourceController.class
+com\javadeveloperzone\SecurityResourceServerConfig.class
